@@ -8,7 +8,6 @@ Welcome to the git_test wiki! This is a sample documentation for a Greek orderin
 
 Pylon Touch is a simple, intuitive restaurant order management system for the hospitality and catering sector. 
 
-
 | **Information type** | **Description** |
  --- | ---
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
