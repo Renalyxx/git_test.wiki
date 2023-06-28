@@ -36,3 +36,18 @@ Contact:
 
 > text for a quote 
 
+
+## What is Pylon Touch?
+### Summary
+Pylon Touch is a simple, intuitive restaurant order management system for the hospitality and catering sector. Its features include a digital menu and pricing system, a table overview and easy management of personnel. 
+
+### Detailed Overview
+The features are the following:
+1. Table management
+2. Menu and categorization
+3. Tax authorities link
+4. ....
+
+### Example
+_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
+
