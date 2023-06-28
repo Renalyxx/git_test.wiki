@@ -1,8 +1,9 @@
+![image](https://github.com/Renalyxx/git_test/blob/main/Pylon_logo.png)
+
 # Table of Contents
 1. [What is Pylon Touch?](###What-is-Pylon-Touch?)
 2. [NEXT](#NEXT)
 
-![image](https://github.com/Renalyxx/git_test/blob/main/Pylon_logo.png)
 
 ## Pylon Touch: Getting Started
 
@@ -24,7 +25,17 @@ The Touch Explorer is made up of six sections, as illustrated below:
 | 5. Menu | Offers access to all the menu items, as categorized by the administrator. | 
 | 6. Payment and Printing Actions | Allows the user to fulfill orders by cash or credit card, or apply room charges. Invoices and receipts are issued from this menu. An unofficial bill can also be printed. | 
 
-
+## Taking & Fulfilling Orders
+### How to take and fulfill an order using Pylon Touch
+In this section, we will explore how to take an order and fulfill it, covering each part of the process, from the customer's arrival to their departure.
+### Prerequisites
+Before starting to take an order, you must have selected an employee through the employee selection menu.
+### Taking the Order
+1. First, select a table by simply clicking on it in the Tables Overview section. 
+### Result
+_In this section provide information on the expected result, once the user performs the steps of the task._
+### Example
+_In this section example on performing the steps to achieve the expected result._
 
 
 ### Video:
