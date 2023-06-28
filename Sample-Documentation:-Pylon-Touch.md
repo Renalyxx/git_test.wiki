@@ -4,26 +4,21 @@
 
 ![image](https://github.com/Renalyxx/git_test/blob/main/Pylon_logo.png)
 
-Pylon Touch: Getting Started
+## Pylon Touch: Getting Started
 
-## Overview of Pylon Touch
+### What is Pylon Touch?
+Pylon Touch is a simple, intuitive restaurant order management system for the hospitality and catering sector. Pylon Touch allows you to receive, track and fulfill orders, as well as issue receipts. You can access the Touch Explorer after logging in with the credentials provided by your administrator. This document will guide you through the basic features of the program, as well as a basic ordering process.
 
-### Summary
-Pylon Touch is a simple, intuitive restaurant order management system for the hospitality and catering sector. Pylon Touch allows you to receive, track and fulfill orders, as well as issue receipts. You can access the Touch Explorer after logging in with the credentials provided by your administrator. This document will guide you through the basic features of the program, as well as the default ordering process.
-
-### Detailed Overview
+### Overview of Pylon Touch
 
 The Touch Explorer is made up of six sections, as illustrated below:
 
-1. Order List
-2. Actions
-3. Table Information
-4. Tables Overview
-5. Menu 
-6. Payment and Printing Actions
-
-### Example
-_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
+1. Order List : Items added from the menu will appear here. The Order List includes information including Item quantity, Item price and Total price.
+2. Actions : Allows the user to change the quantity of items ordered, delete an item, cancel the order, change the price or apply a discount.
+3. Table Information : This section displays table information as well as the client's details, such as the room number, if applicable.
+4. Tables Overview : A graphic representation of all the restaurant's tables. 
+5. Menu : Offers access to all the menu items, as categorized by the administrator.
+6. Payment and Printing Actions : Allows the user to fulfill orders by cash or credit card, or apply room charges. Invoices and receipts are issued from this menu. An unofficial bill can also be printed.
 
 
 
