@@ -17,17 +17,16 @@ The Touch Explorer is made up of six sections, as illustrated below:
 
 | Section Title | Description |
  --- | ---
-
 | 1 Order List | Items added from the menu will appear here. The Order List includes information including Item quantity, Item price and Total price. | 
 | 2 Actions | Allows the user to change the quantity of items ordered, delete an item, cancel the order, change the price or apply a discount. | 
 | 3 Table Information | This section displays table information as well as the client's details, such as the room number, if applicable. | 
 | 4 Tables Overview | A graphic representation of all the restaurant's tables. | 
 | 5 Menu | Offers access to all the menu items, as categorized by the administrator. | 
-|  | Allows the user to fulfill orders by cash or credit card, or apply room charges. Invoices and receipts are issued from this menu. An unofficial bill can also be printed. | 
+| 6. Payment and Printing Actions | Allows the user to fulfill orders by cash or credit card, or apply room charges. Invoices and receipts are issued from this menu. An unofficial bill can also be printed. | 
 
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
-| 6. Payment and Printing Actions | Use it to provide additional information, such as a table with reference values, or additional information |
+|  | Use it to provide additional information, such as a table with reference values, or additional information |
 
 
 
