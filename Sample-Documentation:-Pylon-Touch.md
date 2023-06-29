@@ -28,14 +28,16 @@ The Touch Explorer is made up of six sections, as illustrated below:
 ## Taking & Fulfilling Orders
 ### How to take and fulfill an order using Pylon Touch
 In this section, we will explore how to take an order and fulfill it, covering each part of the process, from the customer's arrival to their departure.
-### Prerequisites
+### Before Starting
 Before starting to take an order, you must have selected an employee through the employee selection menu.
 ### Taking the Order
 1. First, select a table by simply clicking on it in the Tables Overview section. 
-### Result
-_In this section provide information on the expected result, once the user performs the steps of the task._
-### Example
-_In this section example on performing the steps to achieve the expected result._
+2. Navigate to the items ordered by clicking on the appropriate category in the Menu section.
+3. Use the buttons in the Actions section to change quantities ordered, remove items, cancel the order etc.
+4. To fulfill the order, click on the "Payment by Cash" or "Payment by Card" buttons in the Payment and Printing Actions section. Click on the "Room Charge" button to charge the order to the customer's room.
+
+### Finishing the order
+Following payment, the table will be immediately cleared and ready to be used for a new order. Please ensure that the receipt is printed on the linked cash register.
 
 
 ### Video:
