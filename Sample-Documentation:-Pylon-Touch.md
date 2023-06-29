@@ -1,9 +1,9 @@
 ![image](https://github.com/Renalyxx/git_test/blob/main/Pylon_logo.png)
 
 # Table of Contents
-1. [What is Pylon Touch?](###What-is-Pylon-Touch?)
-2. [NEXT](#NEXT)
-
+1. [Pylon Touch: Getting Started](#pylon-touch-getting-started)
+2. [Taking & Fulfilling Orders](#taking--fulfilling-orders)
+3. [Video: The Ordering Process](#video-the-ordering-process)
 
 ## Pylon Touch: Getting Started
 
@@ -40,7 +40,8 @@ Before starting to take an order, you must have selected an employee through the
 Following payment, the table will be immediately cleared and ready to be used for a new order. Please ensure that the receipt is printed on the linked cash register.
 
 
-### Video:
+## Video: The Ordering Process:
+(Placeholder video)
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=wChE-8fCPa4">
